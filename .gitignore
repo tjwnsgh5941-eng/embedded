@@ -1,0 +1,22 @@
+# Python caches and local environments
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.local
+
+# C build output
+*.o
+*.obj
+*.exe
+a.out
+/ch02/c_test/bmi
+/ch02/c_test/main
+/ch02/c_test/go
+
+# Local measurements and device settings
+/catapult/catapult_config.json
+/catapult/catapult_log.csv
